@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lily's 2nd Birthday Party!</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #ffffff;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        header {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #ff69b4; /* Pink for birthday theme */
+        }
+        h2 {
+            font-size: 1.8em;
+            color: #9370db; /* Purple accent */
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .party-details {
+            background-color: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .photo-item {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .photo-item img {
+            width: 100%;
+            height: auto;
+            transition: transform 0.3s ease;
+            display: block;
+        }
+        .photo-item img:hover {
+            transform: scale(1.05);
+        }
+        .rsvp-form {
+            background-color: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .rsvp-form form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .rsvp-form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .rsvp-form input,
+        .rsvp-form textarea,
+        .rsvp-form select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+        }
+        .rsvp-form button {
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .rsvp-form button:hover {
+            background-color: #ff5ba7;
+        }
+        .location {
+            margin-bottom: 30px;
+        }
+        .location iframe {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #999999;
+            font-size: 0.9em;
+            padding: 20px 0;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Lily Turns 2!</h1>
+            <p>Please join us for a fun morning at the park</p>
+        </header>
+
+        <div class="party-details">
+            <h2>Party Details</h2>
+            <p><strong>Date:</strong> August 23rd, 2025</p>
+            <p><strong>Time:</strong> 10:00 AM - 12:30 PM</p>
+            <p><strong>Location:</strong> Wash Park Toddler Playground</p>
+            <p><strong>Note:</strong> Gifts are optional. Your presence is the best present!</p>
+        </div>
+
+        <div class="rsvp-form">
+            <h2>RSVP</h2>
+            <form action="https://formspree.io/f/xeogyvak" method="POST">
+                <div>
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div>
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="attending">Will you be attending?</label>
+                    <select id="attending" name="attending" required>
+                        <option value="">Please select</option>
+                        <option value="yes">Yes, we'll be there!</option>
+                        <option value="no">Sorry, we can't make it</option>
+                        <option value="maybe">Maybe (we'll confirm later)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="guests">Number of guests (including yourself):</label>
+                    <input type="number" id="guests" name="guests" min="1" max="10">
+                </div>
+                <div>
+                    <label for="message">Message (optional):</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit">Send RSVP</button>
+            </form>
+        </div>
+
+        <div class="photo-grid">
+            <div class="photo-item">
+                <img src="images/lilycamp.jpg" alt="Lily camping">
+            </div>
+            <div class="photo-item">
+                <img src="images/lilyfruit.jpg" alt="Lily with fruit">
+            </div>
+            <div class="photo-item">
+                <img src="images/lilypiano.jpg" alt="Lily playing piano">
+            </div>
+            <div class="photo-item">
+                <img src="images/lilysibs.jpg" alt="Lily with siblings">
+            </div>
+            <div class="photo-item">
+                <img src="images/lilysplashpad.jpg" alt="Lily at splash pad">
+            </div>
+            <div class="photo-item">
+                <img src="images/lilytub.jpg" alt="Lily in tub">
+            </div>
+        </div>
+
+        <div class="location">
+            <h2>Location</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d551.924919787381!2d-104.9714065287389!3d39.7031673686981!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x876c7f0057627615%3A0xb44e819d1b72f1a9!2sWashington%20Park%20Playground!5e1!3m2!1sen!2sus!4v1754943380005!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+
+
+        <footer>
+            &copy; <script>document.write(new Date().getFullYear());</script> Dave Hawkins | <a href="https://links.iamdavehawkins.com" style="color: #999999; text-decoration: none;">links.iamdavehawkins.com</a>
+        </footer>
+    </div>
+</body>
+</html>
